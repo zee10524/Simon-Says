@@ -1,0 +1,100 @@
+body{
+
+    /* background-color: burlywood; */
+  /* l/   text-align: center; */
+
+}
+
+h1{
+
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+h3{
+
+    text-align: center;
+}
+
+body {
+    -webkit-animation:name 3s infinite;
+}
+
+@-webkit-keyframes name {
+    0% {background-color :green;}
+    50% {background-color:red}
+    100% {background-color: green;}
+}
+
+
+.btn{
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2.5rem;
+}
+
+.btn-container{
+
+    display: flex;
+    justify-content: center;
+}
+
+.yellow{
+
+    background-color: #f99b45;
+
+
+}
+
+.red{
+
+    background-color: #d95980;
+
+}
+
+.green{
+
+    background-color: #819ff9;
+}
+
+.purple{
+
+    background-color: #63aac0;
+}
+
+.flash{
+
+    background-color: white;
+}
+
+.userflash{
+
+    background-color: green  ;
+
+
+}
+
+.wrongflash{
+
+    background-color: red;
+}
+
+
+@keyframes blink {
+    0%, 100% {
+      opacity: 1; /* Fully visible */
+    }
+    50% {
+      opacity: 0; /* Hidden */
+    }
+  }
+
+  /* Apply the animation to the heading */
+  .blinking {
+    animation: blink 2s 3; /* Animation lasts 1 second, repeats infinitely */
+  }
